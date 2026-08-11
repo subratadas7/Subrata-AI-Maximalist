@@ -70,6 +70,7 @@ export default function Contact() {
               <textarea
                 required
                 rows="6"
+                name="message"
                 placeholder="Tell us about your project..."
                 className="w-full rounded-2xl border-4 border-[#FF6B35] bg-[#0D0D1A]/80 p-6 text-lg font-bold text-white outline-none placeholder:text-white/40 focus:border-[#FF3AF2]"
               />
